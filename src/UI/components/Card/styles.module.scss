@@ -1,17 +1,12 @@
 .card {
-  box-sizing: border-box;
-  overflow: hidden;
-  width: 302px;
-  height: 414px;
-  border-radius: 20px;
-  background-color: #ffffff;
-  margin: 1rem;
-  padding: 12px;
-  transition: all 0.3s ease;
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #e9ecef;
+  transition: box-shadow 0.2s ease;
+  width: 659px;
 
   &:hover {
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    transform: translateY(-4px);
-    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   }
 }

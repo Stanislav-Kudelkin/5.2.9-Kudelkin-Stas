@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  .wrapper {
+    display: flex;
+    align-items: center;
+    .title {
+      width: 390px;
+      margin-right: auto;
+    }
+  }
+  .gif {
+    width: 100%;
+    max-width: 615px;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 20px;
+  }
+}
+h1 {
+  font-weight: 700;
+  font-size: 34px;
+  margin-top: 10px;
+}
